@@ -12,12 +12,16 @@ namespace actividad_10_12
         static void Main(string[] args)
         {
             Console.WriteLine("Cree un diccionario de productos y muestre todos los códigos y nombres almacenados.");
-
-            for (int i = 0; i < 3; i++)
+            Dictionary<int,string>producto=new Dictionary<int,string>();
+            int clave;
+            string nombre;
+            Console.WriteLine("ingrese la cantidad de productos que desea ingresar");
+            int.TryParse(Console.ReadLine(), out int lim);
+            for (int i = 0; i < lim; i++)
             {
 
 
-                Console.WriteLine($"Ingrese  ID NO.{i + 1} de 3 productos");
+                Console.WriteLine($"Ingrese  ID NO.{i + 1} de {lim} productos");
                 int.TryParse(Console.ReadLine(), out clave);
                 if (producto.ContainsKey(clave))
                 {
